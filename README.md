@@ -171,7 +171,7 @@ Import from `@trustless-work/escrow`, `@trustless-work/escrow/hooks`, or `@trust
 | `useManageMilestones`            | Add / edit milestones                                  |
 | `useReleaseFunds`                | Release                                                |
 | `useStartDispute`                | Start dispute                                          |
-| `useResolveDispute`              | Resolve dispute (distributions)                        |
+| `useResolveDispute`              | Resolve dispute (distributions, Stellar or `crossChain`) |
 | `useWithdrawRemainingFunds`      | Withdraw remaining                                     |
 | `useSendTransaction`             | Submit signed XDR (`POST /stellar/send-transaction`)   |
 
